@@ -33,6 +33,7 @@ public class BlogServiceImpl implements BlogService {
     @Override
     public BlogPost createBlogPost(BlogPost blogPost, String JwtUserId) {
         blogPost.setUserId(JwtUserId);
+        System.out.println("New blog post added by user: " + JwtUserId);
         return blogRepository.save(blogPost);
     }
 
